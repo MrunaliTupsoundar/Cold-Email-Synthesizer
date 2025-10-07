@@ -1,0 +1,13 @@
+# Virtual Environment
+venv/
+
+# Environment Variables / Sensitive Data
+.env
+
+# Python Bytecode and Cache Files
+__pycache__/
+*.pyc
+
+# Operating System Files (optional, but good practice)
+.DS_Store
+Thumbs.db
